@@ -1,17 +1,17 @@
 This is written for Ubuntu server. Will run on similar setups.
 
 #Prerequisites
-*Python 3.5 - add-apt-repository ppa:fkrull/deadsnakes  
-             apt-get update  
-             apt-get install python3.5  
+* Python 3.5 - * add-apt-repository ppa:fkrull/deadsnakes  
+               * apt-get update  
+               * apt-get install python3.5  
 
-*Twitter module - python3.5 -m pip install twitter
+* Twitter module - python3.5 -m pip install twitter
 
-*speedtest-cli - git clone https://github.com/sivel/speedtest-cli
+* speedtest-cli - git clone https://github.com/sivel/speedtest-cli
 
-*apache2 (or other webserver) - apt-get install apache2
+* apache2 (or other webserver) - apt-get install apache2
 
-*Automated-speedtests - git clone https://github.com/spencermehta/automated-speedtests
+* Automated-speedtests - git clone https://github.com/spencermehta/automated-speedtests
 
 
 #Setup of directories
