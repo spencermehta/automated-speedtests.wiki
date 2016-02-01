@@ -1,9 +1,9 @@
 This is written for Ubuntu server. Will run on similar setups.
 
 #Prerequisites
-*Python 3.5 - add-apt-repository ppa:fkrull/deadsnakes
-             apt-get update
-             apt-get install python3.5
+*Python 3.5 - add-apt-repository ppa:fkrull/deadsnakes  
+             apt-get update  
+             apt-get install python3.5  
 
 *Twitter module - python3.5 -m pip install twitter
 
