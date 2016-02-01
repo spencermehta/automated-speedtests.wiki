@@ -1,6 +1,6 @@
 This is written for Ubuntu server. Will run on similar setups.
 
-#Prerequisits
+#Prerequisites
 *Python 3.5 - add-apt-repository ppa:fkrull/deadsnakes
              apt-get update
              apt-get install python3.5
