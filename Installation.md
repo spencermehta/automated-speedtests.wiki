@@ -35,7 +35,7 @@ On line 67 change any of the text in the speech marks to customise your tweet i.
 
 On lines 72 and 74 change the value '1800' to how the interval (in seconds) you want there to be between speed tests. The default, 1800, is half an hour.  
 
-#Exectuion
+#Execution
 If you are using SSH, open up a screen (apt-get install screen) and navigate to the directory where speedtest_bot.py is located.  
 Execute `python3.5 speedtest_bot.py`  
 The program is now running. Visit the IP address/domain configured for your webserver and you can see the graph for speed tests. The graph will be empty if you visit immediately as no speed test will be conducted until one interval has passed.  
