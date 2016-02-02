@@ -41,4 +41,4 @@ Execute `python3.5 speedtest_bot.py`
 The program is now running. Visit the IP address/domain configured for your webserver and you can see the graph for speed tests. The graph will be empty if you visit immediately as no speed test will be conducted until one interval has passed.  
 
 #Support
-Contact [@spencermehta](http://twitter.com/spencermehta) on Twitter for support.
+Contact [@spencermehta](http://twitter.com/spencermehta) on Twitter or [the official subreddit](http://reddit.com/r/automated_speedtests) for support.
