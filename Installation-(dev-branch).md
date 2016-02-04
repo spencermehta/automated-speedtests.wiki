@@ -34,9 +34,9 @@ On line 31 change the path to where you copied the website folder to. Note that 
 For example `webserver_path = "/var/www/html"`
 
 #Execution
-**Method 1 - ** If you are using SSH, open up a screen (apt-get install screen, screen) and navigate to the directory where speedtest_bot.py is located.  
+**Method 1** -  If you are using SSH, open up a screen (apt-get install screen, screen) and navigate to the directory where speedtest_bot.py is located.  
 Execute `python3.5 speedtest_bot.py`  
-**Method 2 -** Follow [these instructions](http://blog.scphillips.com/posts/2013/07/getting-a-python-script-to-run-in-the-background-as-a-service-on-boot/) to run it as a process.  
+**Method 2** - Follow [these instructions](http://blog.scphillips.com/posts/2013/07/getting-a-python-script-to-run-in-the-background-as-a-service-on-boot/) to run it as a process.  
 
 
 The program is now running. Visit the IP address/domain configured for your webserver and you can see the graph for speed tests. The graph will be empty if you visit immediately as no speed test will be conducted until one interval has passed.  
