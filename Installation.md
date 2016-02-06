@@ -46,7 +46,7 @@ The program is now running. Visit the IP address/domain configured for your webs
 #Graphs
 There are three graphs available which you can choose from. Simply rename the `html` file of the graph you want to `index.html` or visit `http://webserverip/chartname.html`.  
 
-`line.html` - a simple line graph. It is duplicated as `index.html`
+`line.html` - a simple line graph. It is duplicated as `index.html`  
 `stackedArea.html` - a stacked area graph.  
 `animated.html` - an animated line graph  
 
