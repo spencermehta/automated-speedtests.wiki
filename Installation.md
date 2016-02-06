@@ -13,25 +13,27 @@ This is written for Ubuntu server. Will run on similar setups such as Raspberry 
 
 
 #Setup of directories
-Leave speedtest_bot.py in a directory of your choice and move the website folder into your webserver directory (Usually /var/www/html/ if you haven't set up virtual hosts).
+Move the website folder into your webserver directory (Usually /var/www/html/ if you haven't set up virtual hosts)  or point apache2 to the git clone folder (requirement if you want to set up automatic updates).
 
-Now open speedtest_bot.py to edit.  
+Now open config.py to edit.  
 
-On line 13 set the warning limit to the download speed below which you want retesting and tweeting to yourself to occur  
-On line 15 set the action limit to the download speed below which you want tweeting to your ISP to occur, after retest  
-On lines 17 change the value '1800' to the interval (in seconds) you want there to be between speed tests.  
+Set `warning_limit` to the speed below which you want to be tweeted with a warning of a slow connection.  
+Set `action_limit` to the speed below which you want your ISP tweeted about your slow connection.  
 
-On lines 20-23, input into the speech marks your Twitter API information. Visit [apps.twitter.com](http://apps.twitter.com) to obtain this information. The account you log in with will be the one with which the tweets are sent out.  
+Set `interval` to the time, in seconds, you want to wait between tests.  
 
-On line 26 you can customise the content of the tweet which is sent when the download speed falls below the action limit - i.e add you and your ISP's twitter usernames. Note that the download, upload speed and a speedtest image will be added to the end of the tweet.  
+Set `TOKEN` to your Twitter API access token.  
+Set `TOKEN_KEY` to your Twitter API access token secret.  
+Set `CON_SEC` to your Twitter API consumer key.  
+Set `CON_SEC_KEY` to your Twitter API consumer secret.  
 
-On line 27 you can customise the content of the tweet which is sent when the download speed falls below the warning limit - i.e add your twitter username. Note that the download, upload speed and a speedtest image will be added to the end of the tweet.  
+Set `action_tweet` to the message you want to be tweeted when your internet speed falls below `action_limit`.  
+Set `warning_tweet` to the message you want to be tweeted when your internet speed falls below `warning_limit`.  
+Note that the speedtest results aswell as an image of them will be automatically added to the end of the tweets.  
 
-On line 30 change the path to where you downloaded speedtest-cli (The directory you performed the git clone command in)  
-For example `speedtest_cli_path = "/home/spencer/speedtest-cli/speedtest_cli.py"`
+Set `speedtest_cli_path` to the location where your git clone for speedtest-cli is.  
+Set `webserver_path` to the location where you placed the 'website' directory - either in your webserver directory (usually `/var/www/` or in the automated-speedtests git clone if you chose to instead point apache2 to that directory.  
 
-On line 31 change the path to where you copied the website folder to. Note that you mustn't put a / at the end of the path.
-For example `webserver_path = "/var/www/html"`
 
 #Execution
 **Method 1** -  If you are using SSH, open up a screen (apt-get install screen, screen) and navigate to the directory where speedtest_bot.py is located.  
