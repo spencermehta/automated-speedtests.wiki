@@ -1,21 +1,21 @@
 This is written for Ubuntu server. Will run on similar setups such as Raspberry Pi, Debian etc.
 
 #Prerequisites
-* Python 3.5 - add-apt-repository ppa:fkrull/deadsnakes, apt-get update, apt-get install python3.5  
+* Python 3.5 - `add-apt-repository ppa:fkrull/deadsnakes`, `apt-get update`, `apt-get install python3.5` 
 
-* Twitter module - python3.5 -m pip install twitter
+* Twitter module - `python3.5 -m pip install twitter`
 
-* speedtest-cli - git clone https://github.com/sivel/speedtest-cli
+* speedtest-cli - `git clone https://github.com/sivel/speedtest-cli`
 
-* apache2 (or other webserver) - apt-get install apache2
+* apache2 (or other webserver) - `apt-get install apache2`
 
-* Automated-speedtests - git clone https://github.com/spencermehta/automated-speedtests
+* Automated-speedtests - `git clone https://github.com/spencermehta/automated-speedtests`
 
 
 #Setup of directories
-Move the website folder into your webserver directory (Usually /var/www/html/ if you haven't set up virtual hosts)  or point apache2 to the git clone folder (requirement if you want to set up automatic updates).
+Move the `website` folder into your webserver directory (Usually `/var/www/html/` if you haven't set up virtual hosts)  or point apache2 to the git clone folder (requirement if you want to set up automatic updates).
 
-Now open config.py to edit.  
+Now open `config.py` to edit.  
 
 Set `warning_limit` to the speed below which you want to be tweeted with a warning of a slow connection.  
 Set `action_limit` to the speed below which you want your ISP tweeted about your slow connection.  
@@ -36,7 +36,7 @@ Set `webserver_path` to the location where you placed the 'website' directory - 
 
 
 #Execution
-**Method 1** -  If you are using SSH, open up a screen (apt-get install screen, screen) and navigate to the directory where speedtest_bot.py is located.  
+**Method 1** -  If you are using SSH, open up a screen (`apt-get install screen`, `screen`) and navigate to the directory where `speedtest_bot.py` is located.  
 Execute `python3.5 speedtest_bot.py`  
 **Method 2** - Follow [these instructions](http://blog.scphillips.com/posts/2013/07/getting-a-python-script-to-run-in-the-background-as-a-service-on-boot/) to run it as a process.  
 
