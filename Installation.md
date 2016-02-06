@@ -44,7 +44,7 @@ Execute `python3.5 speedtest_bot.py`
 The program is now running. Visit the IP address/domain configured for your webserver and you can see the graph for speed tests. The graph will be empty until the first speed test has completed.  
 
 #Graphs
-There are three graphs available which you can choose from. Simply rename the `html` file of the graph you want to `index.html` or visit `http://webserverip/chartname.html`.  
+There are three graphs available which you can choose from. To set a different chart as default simply rename the `html` file of the graph you want to `index.html`.  
 
 `line.html` - a simple line graph. It is duplicated as `index.html`  
 `stackedArea.html` - a stacked area graph.  
