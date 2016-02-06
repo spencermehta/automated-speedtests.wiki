@@ -41,7 +41,14 @@ Execute `python3.5 speedtest_bot.py`
 **Method 2** - Follow [these instructions](http://blog.scphillips.com/posts/2013/07/getting-a-python-script-to-run-in-the-background-as-a-service-on-boot/) to run it as a process.  
 
 
-The program is now running. Visit the IP address/domain configured for your webserver and you can see the graph for speed tests. The graph will be empty if you visit immediately as no speed test will be conducted until one interval has passed.  
+The program is now running. Visit the IP address/domain configured for your webserver and you can see the graph for speed tests. The graph will be empty until the first speed test has completed.  
+
+#Graphs
+There are three graphs available which you can choose from. Simply rename the `html` file of the graph you want to `index.html` or visit `http://webserverip/chartname.html`.  
+
+`line.html' - a simple line graph. It is duplicated as `index.html`.  
+`stackedArea.html` - a stacked area graph.  
+`animated.html` - an animated line graph  
 
 #Support
 Contact [@spencermehta](http://twitter.com/spencermehta) on Twitter or [the official subreddit](http://reddit.com/r/automated_speedtests) for support.
