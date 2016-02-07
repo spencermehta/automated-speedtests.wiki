@@ -27,9 +27,9 @@ Set `TOKEN_KEY` to your Twitter API access token secret.
 Set `CON_SEC` to your Twitter API consumer key.  
 Set `CON_SEC_KEY` to your Twitter API consumer secret.  
 
-Set `action_tweet` to the message you want to be tweeted when your download speed falls below `action_limit`. Use %p, %d, %u and %img to add in the results.
+Set `action_tweet` to the message you want to be tweeted when your download speed falls below `action_limit`. Use `%p`, `%d`, `%u` and `%img` to add in the results.
 
-Set `warning_tweet` to the message you want to be tweeted when your download speed falls below `warning_limit`. Use %p, %d, %u and %img to add in the results.
+Set `warning_tweet` to the message you want to be tweeted when your download speed falls below `warning_limit`. Use `%p`, `%d`, `%u` and `%img` to add in the results.
 
 Note that an image of the results will be automatically added to the end of the tweets and if you don't want any text in the tweeted before or after the results you can leave the variable blank.  
 
