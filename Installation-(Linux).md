@@ -52,8 +52,8 @@ Save and exit the file then restart apache: `service apache2 restart`
 
 
 ##Execution
-If you are using SSH, open up a screen (`apt-get install screen`, `screen`) and navigate to the directory where `speedtest_bot.py` is located.  
-Execute `python3.5 speedtest_bot.py`  
+If you are using SSH, open up a screen (`apt-get install screen`, `screen`) and navigate to the directory where `automated-speedtests.py` is located.  
+Execute `python3.5 automated-speedtests.py`  
 
 Or you can follow [these instructions](http://blog.scphillips.com/posts/2013/07/getting-a-python-script-to-run-in-the-background-as-a-service-on-boot/) to run it as a process.  
 
