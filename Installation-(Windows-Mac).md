@@ -46,7 +46,7 @@ Open a command prompt in the website directory and execute `python -m SimpleHTTP
 
 
 ##Execution
-Open a command prompt in the automated-speedtests directory and execute `python speedtest_bot.py`.  
+Open a command prompt in the automated-speedtests directory and execute `python automated-speedtests.py`.  
 
 
 The program is now running. Visit `localhost:8000` from the machine or `its local IP address:8000` from another machine on the network to view the graph.
