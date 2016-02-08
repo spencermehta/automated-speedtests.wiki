@@ -4,7 +4,7 @@ This is written for Ubuntu server. Will run on similar setups such as Raspberry 
 
 
 ##Prerequisites
-* [Python 3.5](https://www.python.org/downloads/release/python-351/) - make sure it is added to environment variables
+* [Python 3.5](https://www.python.org/downloads/release/python-351/) - make sure it is added to environment variables on Windows
 
 * Twitter module - `pip install twitter` or `python -m pip install twitter`
 
