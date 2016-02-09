@@ -42,11 +42,20 @@ Set `webserver_path` to the'website' directory.
 
 
 ###Website
-Follow the wiki instructions below if you have no website running on the machine. Otherwise follow [these instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts) to configure virtual hosts (multiple websites running on one machine).  
+Follow the wiki instructions below if you have no website running on the machine. Otherwise follow [these apache2 instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts) or [these nginx instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-virtual-hosts-server-blocks-on-ubuntu-12-04-lts--3) to configure virtual hosts (multiple websites running on one machine).  
 
+**apache2**  
 Execute `vi /etc/apache2/sites-enabled/000-default.conf`  
 Change the path of `DocumentRoot` to where your git clone of `automated-speedtests` is - example: `DocumentRoot /home/spencer/automated-speedtests/website/`  
 Save and exit the file then restart apache: `service apache2 restart`  
+
+**nginx**  
+Execute `cp /etc/nginx/sites-available/default /etc/nginx/sites-available/automated-speedtests`  
+Execute `vi /etc/nginx/sites-available/automated-speedtests`  
+Change `root` to the `website` directory in your git clone.  
+Change `server_name` to either your domain name, local ip or public ip.  
+Save & exit the file  
+Execute `sudo ln -s /etc/nginx/sites-available/autamated-speedtests /etc/nginx/sites-enabled/automated-speedtests`  
 
 
 
