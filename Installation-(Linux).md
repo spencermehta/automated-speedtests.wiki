@@ -8,7 +8,7 @@ This is written for Ubuntu server. Will run on similar setups such as Raspberry 
 
 * Twitter module - `python3.5 -m pip install twitter`
 
-* apache2 (or other webserver) - `apt-get install apache2`
+* nginx - `apt-get install nginx` or apache2 - `apt-get install apache2`
 
 * Automated-speedtests (this program) - `git clone https://github.com/spencermehta/automated-speedtests`
 
