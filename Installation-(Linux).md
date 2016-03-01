@@ -37,7 +37,7 @@ Set `warning_tweet` to the message you want to be tweeted when your download spe
 Note that an image of the results will be automatically added to the end of the tweets and if you don't want any text in the tweeted before or after the results you can leave the variable blank.  
 
 Set `speedtest_cli_path` to the location of speedtest-cli.py.  
-Set `webserver_path` to the'website' directory.  
+Set `webserver_path` to the 'website' directory.  
 
 
 ###Website
