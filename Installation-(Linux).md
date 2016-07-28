@@ -72,4 +72,4 @@ The program is now running. Visit the IP address/domain configured for your webs
 
 
 #Support
-Contact [@spencermehta](http://twitter.com/spencermehta) on Twitter or [the official subreddit](http://reddit.com/r/automated_speedtests) for support.
+Contact [@meowimnotacow](http://twitter.com/meowimnotacow) on Twitter for support.
