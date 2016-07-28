@@ -10,7 +10,7 @@ This is written for Ubuntu server. Will run on similar setups such as Raspberry 
 
 * nginx - `apt-get install nginx` or apache2 - `apt-get install apache2`
 
-* Automated-speedtests (this program) - `git clone https://github.com/spencermehta/automated-speedtests`
+* Automated-speedtests (this program) - `git clone https://github.com/meowimacow/automated-speedtests`
 
 
 
