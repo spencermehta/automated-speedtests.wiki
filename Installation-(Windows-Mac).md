@@ -8,7 +8,7 @@ This is written for Ubuntu server. Will run on similar setups such as Raspberry 
 
 * Twitter module - `pip install twitter` or `python -m pip install twitter`
 
-* [Automated-speedtests (this program)](https://github.com/spencermehta/automated-speedtests)
+* [Automated-speedtests (this program)](https://github.com/meowimacow/automated-speedtests)
 
 
 
