@@ -77,6 +77,9 @@ ExecStart=/usr/bin/python /path/to/automated-speedtests.py
 [Install]
 WantedBy=multi-user.target`  
 ```
+Then execute `systemctl start automated-speedtests`.  
+
+
 
 The program is now running. Visit the IP address/domain configured for your webserver and you can see the graph for speed tests. The graph will be empty until the first speed test has completed.  
 
