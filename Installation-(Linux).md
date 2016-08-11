@@ -4,7 +4,7 @@ This is written for Ubuntu server. Will run on similar setups such as Raspberry 
 
 
 ##Prerequisites
-* Python 3.5 - `apt install python3.5` `wget https://bootstrap.pypa.io/get-pip.py` `sudo python3 get-pip.py` 
+* Python 3.5 - `apt install python3.5`, `wget https://bootstrap.pypa.io/get-pip.py`, `sudo python3 get-pip.py` 
 
 * Twitter module - `python3.5 -m pip install twitter`
 
