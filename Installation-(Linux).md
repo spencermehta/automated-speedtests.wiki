@@ -65,7 +65,8 @@ Execute `python3.5 automated-speedtests.py`
 
 You may also run the script with `systemd` so it will automatically start when the system boots. 
 Create a new file in `/etc/systemd/system/` called `automated-speedtests.service` and copy the following to it:
-`[Unit]
+```
+[Unit]
 Description=Automatically perform internet speed tests
 After=multi-user.target
 
@@ -75,7 +76,7 @@ ExecStart=/usr/bin/python /path/to/automated-speedtests.py
 
 [Install]
 WantedBy=multi-user.target`  
-
+```
 
 The program is now running. Visit the IP address/domain configured for your webserver and you can see the graph for speed tests. The graph will be empty until the first speed test has completed.  
 
