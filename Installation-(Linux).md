@@ -4,11 +4,11 @@ This is written for Ubuntu server. Will run on similar setups such as Raspberry 
 
 
 ##Prerequisites
-* Python 3.5 - `add-apt-repository ppa:fkrull/deadsnakes`, `apt-get update`, `apt-get install python3.5` 
+* Python 3.5 - `apt install python3.5` 
 
 * Twitter module - `python3.5 -m pip install twitter`
 
-* nginx - `apt-get install nginx` or apache2 - `apt-get install apache2`
+* nginx - `apt install nginx` or apache2 - `apt install apache2`
 
 * Automated-speedtests (this program) - `git clone https://github.com/meowimacow/automated-speedtests`
 
