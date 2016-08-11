@@ -54,7 +54,7 @@ Execute `vi /etc/nginx/sites-available/automated-speedtests`
 Change `root` to the `website` directory in your git clone.  
 Change `server_name` to either your domain name, local ip or public ip.  
 Save & exit the file  
-Execute `sudo ln -s /etc/nginx/sites-available/autamated-speedtests /etc/nginx/sites-enabled/automated-speedtests`  
+Execute `sudo ln -s /etc/nginx/sites-available/automated-speedtests /etc/nginx/sites-enabled/automated-speedtests`  
 
 
 
