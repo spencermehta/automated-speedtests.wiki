@@ -6,7 +6,7 @@ This is written for Ubuntu server. Will run on similar setups such as Raspberry 
 ##Prerequisites
 * Python 3.5 (with pip) - `apt install python3.5`, `wget https://bootstrap.pypa.io/get-pip.py`, `sudo python3.5 get-pip.py` 
 
-* Twitter module - `python3.5 -m pip install twitter`
+* Twitter module - `python3.5 -m pip install python-twitter`
 
 * nginx - `apt install nginx` or apache2 - `apt install apache2`
 
