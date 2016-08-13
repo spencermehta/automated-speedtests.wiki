@@ -20,25 +20,20 @@ This is written for Ubuntu server. Will run on similar setups such as Raspberry 
 ###Config
 Open `config.json` in a text editor.  
 
-Set `warning_limit` to the speed below which you want to be tweeted with a warning of a slow connection.  
-Set `action_limit` to the speed below which you want your ISP tweeted about your slow connection.  
-
 Set `interval` to the time, in seconds, you want to wait between tests.  
 
-Set `speedtest_cli_path` to the location of speedtest-cli.py.  
-Set `webserver_path` to the 'website' directory. 
+Set `speedtestPath` to the location of speedtest-cli.py.  
+Set `webserverPath` to the 'website' directory. 
 
-In `twitter`:
+In `twitter`:  
 Set `tweeting` to `enabled` if you want your to send out a tweet when your download speed falls below certain thresholds.  
-Set `twitterToken` to your Twitter API access token.  
 Set `twitterConsumerKey` to your Twitter API access token secret.  
-Set `twitterTokenSecret` to your Twitter API consumer key.  
 Set `twitterConsumerSecret` to your Twitter API consumer secret.  
+Set `twitterToken` to your Twitter API access token.  
+Set `twitterTokenSecret` to your Twitter API consumer key.  
 
-Set `warning_tweet` to the message you want to be tweeted when your download speed falls below `action_limit`. Use `%p`, `%d`, `%u` and `%img` to add in the results.
-
-Set `action_tweet` to the message you want to be tweeted when your download speed falls below `warning_limit`. Use `%p`, `%d`, `%u` and `%img` to add in the results.
-
+In `thresholds`:  
+Set the number as the download speed below which you want that message to be tweeted and enter your message into the text field, as shown by the examples. Use %d, %u, %p and %img to add the recorded download speed, upload speed, ping and speedtest image, respectively. You may add as many thresholds as you want but only one message per threshold and they must be in descending download speed.  
 
 
 ###Website
