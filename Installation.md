@@ -73,6 +73,7 @@ ExecStart=/usr/bin/python /path/to/automated-speedtests.py
 WantedBy=multi-user.target`  
 ```
 Then execute `systemctl start automated-speedtests`.  
+**Note:** You may need to enter the full paths for `speedtestPath` and `webserverPath` if you experience issues with this method.
 
 
 
