@@ -35,6 +35,9 @@ Set `twitterTokenSecret` to your Twitter API consumer key.
 In `thresholds`:  
 Set the number as the download speed below which you want that message to be tweeted and enter your message into the text field, as shown by the examples. Use %d, %u, %p and %img to add the recorded download speed, upload speed, ping and speedtest image, respectively. You may add as many thresholds as you want but only one message per threshold and they must be in descending download speed.  
 
+Set the `hostname` to the one you want to use for ping tests.  
+
+
 
 ###Website
 Follow the wiki instructions below if you have no website running on the machine. Otherwise follow [these apache2 instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts) or [these nginx instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-virtual-hosts-server-blocks-on-ubuntu-12-04-lts--3) to configure virtual hosts (multiple websites running on one machine).  
